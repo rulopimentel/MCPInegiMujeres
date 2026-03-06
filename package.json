@@ -1,0 +1,21 @@
+{
+  "name": "mcpinegimujeres",
+  "version": "1.0.0",
+  "description": "MCP Server como ejercicio para tools, resources y prompts con base a indicadores de INEGI",
+  "license": "ISC",
+  "author": "@rulopimentel",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node src/index.ts",
+    "build": "tsc && chmod 755 build/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "typescript": "^5.9.3"
+  }
+}
